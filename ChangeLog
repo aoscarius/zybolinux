@@ -1,0 +1,46 @@
+# ChangeLog
+
+ZyBo Linux 0.29-rc (released 31-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		- Some fix.
+		+ Changed the Device Tree Source patching system to add the activation of
+		  USB and USB PHY on the board.
+
+ZyBo Linux 0.28.1 (released 31-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		+ Added the small fix to the ethernet patch.
+
+ZyBo Linux 0.28-rc (released 25-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		+ Added the patch that integrate the UIO module support in the kernel.
+
+ZyBo Linux 0.27-rc (released 20-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		- Some fix in various point of the script.
+		- Tweak the u-Boot patch method
+		+ Added ntp sync at boot with ntp.ubuntu.com server (no hardware RTC tweak)
+		+ Added the option for select git source of u-Boot and kernel
+
+ZyBo Linux 0.25.3 (released 20-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		- Some fix in various point of the script.
+
+ZyBo Linux 0.25.1 (released 19-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		- A bug-fix on copy of linux source into the image.
+		
+ZyBo Linux 0.25-rc (released 18-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		- Some bug-fix.
+		+ Added the fixing for the ethernet chip, now fully functional enabled at boot. 
+		+ Added the conditional compilation of extra modules with copy of the kernel 
+		  source in the image. This open the possibility of compile all kind of 
+		  kernel extension direct on the ZyBo board at runtime. 
+
+ZyBo Linux 0.13-rc (released 13-05-2016) Oscar Castello <aoscarius@gmail.com>
+	* zybolinux.sh: 
+		- First release candidate of the script with tag 0.13-rc. 
+		  The script download all necessary file to compile a linux kernel and 
+		  u-boot loader	and patch it to run on the ZyBo Board. At last, it create
+		  a SD Card image ready that can be mount and customized or put on a media 
+		  and boot on the board.
